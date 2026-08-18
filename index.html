@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マプドラ</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1b1c1e;
+    --muted: #5f6368;
+    --line: #e3e5e8;
+    --accent: #0b57d0;
+    --card: #f6f8fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --fg: #e6e8eb;
+      --muted: #a3a8af;
+      --line: #2c3038;
+      --accent: #a8c7fa;
+      --card: #1d2026;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+      "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 32px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 28px 0;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.87rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>マプドラ</h1>
+  <p class="tagline">走った道のりを地図に残し、立ち寄った場所を集めていくドライブ記録アプリ</p>
+</header>
+
+<h2>できること</h2>
+<ul>
+  <li>走行の記録 — 走った道のりを地図に線で残し、距離・時間・速度を表示します</li>
+  <li>チェックポイント集め — 道の駅・SA/PA・駅・城・灯台など全国約25,000ヶ所を、通りかかると自動で獲得します</li>
+  <li>道路の走破率 — 国道・高速道路を、走ったぶんだけ塗りつぶしていきます</li>
+  <li>都道府県・市区町村の到達記録</li>
+  <li>写真ピン、給油・燃費の記録、統計、称号</li>
+</ul>
+
+<div class="card">
+  <strong>記録は端末の中だけに保存されます。</strong>
+  アカウント登録もログインも不要で、走行記録や写真が開発者に送られることはありません。
+</div>
+
+<h2>プライバシー</h2>
+<ul>
+  <li><a href="privacy.html">プライバシーポリシー</a></li>
+</ul>
+
+<h2>お問い合わせ</h2>
+<ul>
+  <li><a href="mailto:mapdrive2026@gmail.com">mapdrive2026@gmail.com</a></li>
+</ul>
+
+<footer>
+  マプドラは個人が開発したアプリです。ヤフー株式会社および「ハイタッチ! drive」とは一切関係ありません。<br>
+  地図: Google Maps / 道の駅: 国土数値情報(国土交通省) / 道路・施設: OpenStreetMap contributors (ODbL) / 名所リスト: Wikidata (CC0) / 天気: Open-Meteo / 雨雲: RainViewer
+</footer>
+
+</main>
+</body>
+</html>
